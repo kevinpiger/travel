@@ -309,13 +309,15 @@
   },
   "food-15": {
     "label": "函館味彩拉麵｜本店",
-    "destination": "あじさい 本店 函館",
-    "kind": "query"
+    "destination": "41.7945801,140.7533568",
+    "placeId": "",
+    "kind": "point"
   },
   "food-16": {
     "label": "小丑漢堡｜海灣地區本店",
-    "destination": "ラッキーピエロ ベイエリア本店",
-    "kind": "query"
+    "destination": "41.765756,140.7149328",
+    "placeId": "",
+    "kind": "point"
   },
   "food-17": {
     "label": "Meguriya｜鹿肉料理",
@@ -683,6 +685,54 @@
     "label": "支笏湖溫泉／遊客中心周邊",
     "destination": "42.7727487,141.4041342",
     "kind": "point"
+  },
+  "shop-montbell-akarenga": {
+    "label": "mont-bell｜札幌赤磚 Terrace 店",
+    "destination": "43.0638589,141.3508723",
+    "placeId": "",
+    "kind": "point"
+  },
+  "food-shunka-hakodate": {
+    "label": "旬花｜函館迴轉壽司",
+    "destination": "41.7950706,140.7537536",
+    "placeId": "",
+    "kind": "point"
+  },
+  "shop-muji-hakodate": {
+    "label": "MUJI 無印良品｜Share Star 函館",
+    "destination": "41.7895949,140.7519594",
+    "placeId": "",
+    "kind": "point"
+  },
+  "spot-yukura": {
+    "label": "湯倉神社",
+    "destination": "41.7822064,140.7910424",
+    "placeId": "",
+    "kind": "point"
+  },
+  "spot-hakodate-tropical": {
+    "label": "函館熱帶植物園｜猴子泡湯",
+    "destination": "41.7740093,140.7895005",
+    "placeId": "",
+    "kind": "point"
+  },
+  "food-ichimonji-hakodate": {
+    "label": "一文字拉麵｜函館總本店",
+    "destination": "41.7748946,140.7878955",
+    "placeId": "",
+    "kind": "point"
+  },
+  "food-hanamaru-kiralis": {
+    "label": "根室花丸｜Kiralis 函館店",
+    "destination": "41.77293,140.7286344",
+    "placeId": "",
+    "kind": "point"
+  },
+  "food-rokkatei-goryo": {
+    "label": "六花亭｜五稜郭店",
+    "destination": "41.796375,140.7532888",
+    "placeId": "",
+    "kind": "point"
   }
 };
   const aliases = {
@@ -814,7 +864,22 @@
   "小樽天狗山｜12/6下午主線": "spot-14",
   "Toraya": "food-toraya",
   "白金青池／白鬚瀑布": "spot-15",
-  "支笏湖溫泉／遊客中心周邊": "shikotsu"
+  "支笏湖溫泉／遊客中心周邊": "shikotsu",
+  "mont-bell｜札幌赤磚 Terrace 店": "shop-montbell-akarenga",
+  "モンベル 札幌赤れんが テラス店": "shop-montbell-akarenga",
+  "旬花｜函館迴轉壽司": "food-shunka-hakodate",
+  "回転寿司 函館 旬花": "food-shunka-hakodate",
+  "MUJI 無印良品｜Share Star 函館": "shop-muji-hakodate",
+  "無印良品 シエスタハコダテ": "shop-muji-hakodate",
+  "湯倉神社": "spot-yukura",
+  "函館熱帶植物園｜猴子泡湯": "spot-hakodate-tropical",
+  "函館市熱帯植物園": "spot-hakodate-tropical",
+  "一文字拉麵｜函館總本店": "food-ichimonji-hakodate",
+  "函館麺や 一文字 函館総本店": "food-ichimonji-hakodate",
+  "根室花丸｜Kiralis 函館店": "food-hanamaru-kiralis",
+  "回転寿司 根室花まる キラリス函館店": "food-hanamaru-kiralis",
+  "六花亭｜五稜郭店": "food-rokkatei-goryo",
+  "六花亭 五稜郭店": "food-rokkatei-goryo"
 };
   const events = {
   "5": {
@@ -915,26 +980,45 @@
       "market"
     ],
     "1": [
+      "goryo"
+    ],
+    "2": [
       "goryopark",
       "goryo"
     ],
     "3": [
-      "hachimanzaka",
-      "church"
+      "food-rokkatei-goryo"
     ],
     "4": [
-      "ropebase"
+      "shop-muji-hakodate"
     ],
     "5": [
-      "ropebase"
+      "food-15",
+      "food-shunka-hakodate"
     ],
     "6": [
-      "ropebase"
+      "kanemori"
     ],
     "7": [
-      "ropebase"
+      "kanemori"
+    ],
+    "8": [
+      "hachimanzaka"
     ],
     "9": [
+      "ropebase"
+    ],
+    "10": [
+      "ropebase"
+    ],
+    "11": [
+      "ropebase",
+      "food-16"
+    ],
+    "12": [
+      "food-16"
+    ],
+    "13": [
       "lagent"
     ]
   },
@@ -946,26 +1030,36 @@
       "lagent"
     ],
     "2": [
-      "kanemori",
-      "mashu",
-      "market"
+      "spot-yukura"
     ],
     "3": [
-      "lagent"
+      "spot-yukura"
     ],
     "4": [
-      "hakodate"
+      "spot-hakodate-tropical"
     ],
     "5": [
-      "sapporo"
+      "spot-hakodate-tropical"
     ],
     "6": [
-      "gracery"
+      "food-ichimonji-hakodate",
+      "food-hanamaru-kiralis"
     ],
     "7": [
-      "shihachi"
+      "lagent",
+      "hakodate"
     ],
     "8": [
+      "hakodate",
+      "sapporo"
+    ],
+    "9": [
+      "gracery"
+    ],
+    "10": [
+      "shihachi"
+    ],
+    "11": [
       "gracery"
     ]
   },
