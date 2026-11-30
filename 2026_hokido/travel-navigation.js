@@ -225,7 +225,7 @@
     "kind": "point"
   },
   "white": {
-    "label": "白色戀人公園｜替換加選",
+    "label": "白色戀人公園",
     "destination": "43.0888751,141.2717042",
     "placeId": "",
     "kind": "point"
@@ -352,8 +352,9 @@
   },
   "extra-02": {
     "label": "札幌諏訪神社",
-    "destination": "札幌諏訪神社",
-    "kind": "query"
+    "destination": "43.0758455,141.3537926",
+    "placeId": "",
+    "kind": "point"
   },
   "extra-03": {
     "label": "宮之森法蘭西斯教會冬季燈飾",
@@ -733,6 +734,36 @@
     "destination": "41.796375,140.7532888",
     "placeId": "",
     "kind": "point"
+  },
+  "spot-head-buddha": {
+    "label": "頭大佛殿",
+    "destination": "42.9205674,141.3627884",
+    "placeId": "",
+    "kind": "point"
+  },
+  "spot-moai": {
+    "label": "摩艾石像",
+    "destination": "42.9221993,141.3621401",
+    "placeId": "",
+    "kind": "point"
+  },
+  "makomanai": {
+    "label": "真駒內站",
+    "destination": "42.9910637,141.3584349",
+    "placeId": "",
+    "kind": "point"
+  },
+  "maruyama-park": {
+    "label": "圓山公園（園區）",
+    "destination": "43.0557453,141.3126073",
+    "placeId": "",
+    "kind": "point"
+  },
+  "extra-airport-lounge": {
+    "label": "機場貴賓室（場所待確認）",
+    "destination": "",
+    "kind": "unresolved",
+    "reason": "尚未選定貴賓室及確認資格，請先看官方場所資訊"
   }
 };
   const aliases = {
@@ -771,7 +802,7 @@
   "森林精靈露臺": "ningle",
   "圓山公園站": "maruyama",
   "北海道神宮": "spot-03",
-  "Toraya｜鰻魚與季節料理": "toraya",
+  "Toraya｜鰻魚與季節料理": "food-toraya",
   "大通公園": "spot-01",
   "白色戀人公園｜替換加選": "white",
   "天狗山纜車山麓／巴士下車站周邊": "tengu",
@@ -879,7 +910,16 @@
   "根室花丸｜Kiralis 函館店": "food-hanamaru-kiralis",
   "回転寿司 根室花まる キラリス函館店": "food-hanamaru-kiralis",
   "六花亭｜五稜郭店": "food-rokkatei-goryo",
-  "六花亭 五稜郭店": "food-rokkatei-goryo"
+  "六花亭 五稜郭店": "food-rokkatei-goryo",
+  "頭大佛殿": "spot-head-buddha",
+  "頭大仏殿": "spot-head-buddha",
+  "摩艾石像｜真駒內瀧野靈園": "spot-moai",
+  "モアイ像": "spot-moai",
+  "圓山公園（園區）": "maruyama-park",
+  "円山公園": "maruyama-park",
+  "機場午餐／貴賓室": "extra-airport-lounge",
+  "うなぎと季節料理 とらや": "food-toraya",
+  "真駒內站": "makomanai"
 };
   const events = {
   "5": {
@@ -1103,47 +1143,88 @@
   },
   "12": {
     "0": [
-      "maruyama"
+      "gracery"
     ],
     "1": [
-      "jingu"
+      "makomanai"
     ],
     "2": [
-      "maruyama"
+      "makomanai",
+      "spot-moai"
     ],
     "3": [
-      "odori"
+      "spot-moai",
+      "spot-head-buddha"
+    ],
+    "4": [
+      "spot-head-buddha"
     ],
     "5": [
-      "activity-munich"
+      "makomanai"
     ],
     "6": [
+      "maruyama",
       "toraya"
     ],
     "7": [
       "toraya"
     ],
     "8": [
+      "maruyama-park"
+    ],
+    "9": [
+      "jingu"
+    ],
+    "10": [
+      "maruyama",
+      "white"
+    ],
+    "11": [
+      "white"
+    ],
+    "12": [
+      "gracery"
+    ],
+    "13": [
       "gracery"
     ]
   },
   "13": {
+    "0": [
+      "gracery"
+    ],
     "1": [
       "gracery"
     ],
     "2": [
-      "gracery"
+      "extra-02"
     ],
     "3": [
-      "cts"
+      "extra-02"
     ],
     "4": [
-      "ctsi"
+      "sapporo"
+    ],
+    "5": [
+      "sapporo",
+      "cts"
     ],
     "6": [
-      "ctsi"
+      "cts"
     ],
     "7": [
+      "ctsi"
+    ],
+    "8": [
+      "ctsi"
+    ],
+    "9": [
+      "ctsi"
+    ],
+    "10": [
+      "ctsi"
+    ],
+    "11": [
       "tpe"
     ]
   }
