@@ -764,6 +764,54 @@
     "destination": "",
     "kind": "unresolved",
     "reason": "尚未選定貴賓室及確認資格，請先看官方場所資訊"
+  },
+  "pikmin-jujigai": {
+    "label": "十字街站｜匹克敏活動點",
+    "destination": "41.7645053,140.7194166",
+    "placeId": "",
+    "kind": "point"
+  },
+  "pikmin-kanemori": {
+    "label": "金森紅磚倉庫｜匹克敏活動點",
+    "destination": "41.766843,140.7166676",
+    "placeId": "",
+    "kind": "point"
+  },
+  "pikmin-british-consulate": {
+    "label": "舊英國領事館｜匹克敏活動點",
+    "destination": "41.7661358,140.7103859",
+    "placeId": "",
+    "kind": "point"
+  },
+  "pikmin-motomachi-park": {
+    "label": "元町公園｜匹克敏活動點",
+    "destination": "41.7656517,140.7096539",
+    "placeId": "",
+    "kind": "point"
+  },
+  "pikmin-hachiman": {
+    "label": "八幡坂｜匹克敏活動點",
+    "destination": "41.7638448,140.7116228",
+    "placeId": "",
+    "kind": "point"
+  },
+  "pikmin-ropeway": {
+    "label": "函館山纜車山麓｜匹克敏活動點",
+    "destination": "41.7609284,140.7141179",
+    "placeId": "",
+    "kind": "point"
+  },
+  "pikmin-gotoken": {
+    "label": "五島軒本店｜匹克敏活動點",
+    "destination": "41.7634107,140.7160692",
+    "placeId": "",
+    "kind": "point"
+  },
+  "pikmin-design-center": {
+    "label": "函館社區設計中心｜匹克敏活動點",
+    "destination": "41.7638596,140.7170885",
+    "placeId": "",
+    "kind": "point"
   }
 };
   const aliases = {
