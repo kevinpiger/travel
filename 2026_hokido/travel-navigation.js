@@ -865,6 +865,11 @@
     "label": "Angelique Voyage｜函館本店",
     "destination": "アンジェリック ヴォヤージュ 函館市彌生町3-11",
     "kind": "query"
+  },
+  "food-kikuyo": {
+    "label": "菊陽食堂｜函館朝市本店",
+    "destination": "きくよ食堂 本店 函館市若松町11-15",
+    "kind": "query"
   }
 };
   const aliases = {
@@ -1038,7 +1043,8 @@
   "拉麵專科 笑天": "food-shoten",
   "大黑屋｜函館五稜郭店": "food-daikoku-hakodate",
   "Petite Merveille｜函館站前店": "food-petite-ekimae",
-  "Angelique Voyage｜函館本店": "food-angelique"
+  "Angelique Voyage｜函館本店": "food-angelique",
+  "菊陽食堂｜函館朝市本店": "food-kikuyo"
 };
   const events = {
   "5": {
@@ -1221,8 +1227,7 @@
       "spot-hakodate-tropical"
     ],
     "6": [
-      "food-ichimonji-hakodate",
-      "food-hanamaru-kiralis"
+      "food-kikuyo"
     ],
     "7": [
       "lagent",
