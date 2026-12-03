@@ -812,6 +812,12 @@
     "destination": "41.7638596,140.7170885",
     "placeId": "",
     "kind": "point"
+  },
+  "shop-sportsdepo-kosei": {
+    "label": "SPORTS DEPO｜札幌光星店",
+    "destination": "43.073592,141.359509",
+    "placeId": "",
+    "kind": "point"
   }
 };
   const aliases = {
@@ -967,7 +973,10 @@
   "円山公園": "maruyama-park",
   "機場午餐／貴賓室": "extra-airport-lounge",
   "うなぎと季節料理 とらや": "food-toraya",
-  "真駒內站": "makomanai"
+  "真駒內站": "makomanai",
+  "SPORTS DEPO｜札幌光星店": "shop-sportsdepo-kosei",
+  "SPORTS DEPO 光星店": "shop-sportsdepo-kosei",
+  "スポーツデポ 光星店": "shop-sportsdepo-kosei"
 };
   const events = {
   "5": {
