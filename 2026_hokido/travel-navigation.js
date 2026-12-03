@@ -263,8 +263,9 @@
   },
   "food-06": {
     "label": "蟹座 札幌",
-    "destination": "かに食べ放題 蟹座札幌",
-    "kind": "query"
+    "destination": "43.0562872,141.3558649",
+    "placeId": "",
+    "kind": "point"
   },
   "food-07": {
     "label": "KAGAYOI｜大通 BISSE",
@@ -321,8 +322,9 @@
   },
   "food-17": {
     "label": "Meguriya｜鹿肉料理",
-    "destination": "めぐりや Meguriya 洞爺湖",
-    "kind": "query"
+    "destination": "42.5652239,140.8215861",
+    "placeId": "",
+    "kind": "point"
   },
   "food-18": {
     "label": "札幌飛燕｜新千歲機場店",
@@ -818,6 +820,30 @@
     "destination": "43.073592,141.359509",
     "placeId": "",
     "kind": "point"
+  },
+  "food-shihachi-tanuki": {
+    "label": "Shihachi鮮魚店｜狸COMICHI店",
+    "destination": "43.0580374,141.3552807",
+    "placeId": "",
+    "kind": "point"
+  },
+  "food-dosanko-purin": {
+    "label": "道產子布丁｜KONKON",
+    "destination": "42.4942616,141.1436518",
+    "placeId": "",
+    "kind": "point"
+  },
+  "food-onsenichiba": {
+    "label": "溫泉市場｜地獄蟹飯",
+    "destination": "42.4942277,141.1438794",
+    "placeId": "",
+    "kind": "point"
+  },
+  "food-boyotei": {
+    "label": "望羊蹄｜Boyotei",
+    "destination": "42.5651167,140.8190057",
+    "placeId": "",
+    "kind": "point"
   }
 };
   const aliases = {
@@ -976,7 +1002,17 @@
   "真駒內站": "makomanai",
   "SPORTS DEPO｜札幌光星店": "shop-sportsdepo-kosei",
   "SPORTS DEPO 光星店": "shop-sportsdepo-kosei",
-  "スポーツデポ 光星店": "shop-sportsdepo-kosei"
+  "スポーツデポ 光星店": "shop-sportsdepo-kosei",
+  "Shihachi鮮魚店｜狸COMICHI店": "food-shihachi-tanuki",
+  "シハチ鮮魚店 狸COMICHI店": "food-shihachi-tanuki",
+  "道產子布丁｜KONKON": "food-dosanko-purin",
+  "狐温懇 KONKON（旧店名：道産子ぷりん）": "food-dosanko-purin",
+  "溫泉市場｜地獄蟹飯": "food-onsenichiba",
+  "温泉市場（おんせんいちば）": "food-onsenichiba",
+  "望羊蹄｜Boyotei": "food-boyotei",
+  "レストラン望羊蹄": "food-boyotei",
+  "かに食べ放題 蟹座 札幌": "food-06",
+  "めぐりや": "food-17"
 };
   const events = {
   "5": {
@@ -996,7 +1032,7 @@
       "via"
     ],
     "7": [
-      "tanuki"
+      "food-shihachi-tanuki"
     ],
     "8": [
       "activity-munich"
@@ -1052,6 +1088,18 @@
       "jigoku"
     ],
     "6": [
+      "food-dosanko-purin"
+    ],
+    "7": [
+      "mahoroba"
+    ],
+    "8": [
+      "food-onsenichiba"
+    ],
+    "9": [
+      "food-onsenichiba"
+    ],
+    "10": [
       "mahoroba"
     ]
   },
@@ -1063,7 +1111,8 @@
       "spot-25"
     ],
     "4": [
-      "spot-25"
+      "spot-25",
+      "food-17"
     ],
     "6": [
       "toya"
@@ -1240,9 +1289,12 @@
       "white"
     ],
     "12": [
-      "gracery"
+      "food-06"
     ],
     "13": [
+      "food-06"
+    ],
+    "14": [
       "gracery"
     ]
   },
