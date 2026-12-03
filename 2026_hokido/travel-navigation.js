@@ -305,8 +305,8 @@
   },
   "food-14": {
     "label": "Soup Curry Begirama",
-    "destination": "Soup Curry Begirama 函館",
-    "kind": "query"
+    "destination": "41.7716911,140.7322447",
+    "kind": "point"
   },
   "food-15": {
     "label": "函館味彩拉麵｜本店",
@@ -336,8 +336,9 @@
     "reason": "尚未指定店家，請先確認販售地點"
   },
   "food-20": {
-    "label": "惠比壽食堂｜暫對應惠比壽屋食堂",
-    "reason": "原記錄仍為暫對應，請先確認店名"
+    "label": "惠比壽食堂｜朝市丼飯橫丁",
+    "destination": "えびす食堂 函館市若松町9-15，朝市丼飯橫丁市場，JR函館站步行約1分鐘",
+    "kind": "query"
   },
   "food-21": {
     "label": "鐘樓咖啡｜原名稱保留",
@@ -844,6 +845,26 @@
     "destination": "42.5651167,140.8190057",
     "placeId": "",
     "kind": "point"
+  },
+  "food-shoten": {
+    "label": "拉麵專科 笑天",
+    "destination": "ラーメン専科 笑てん 函館市松風町4-1",
+    "kind": "query"
+  },
+  "food-daikoku-hakodate": {
+    "label": "大黑屋｜函館五稜郭店",
+    "destination": "旭川成吉思汗 大黒屋 函館五稜郭店 函館市本町23-5，第7LC館1樓",
+    "kind": "query"
+  },
+  "food-petite-ekimae": {
+    "label": "Petite Merveille｜函館站前店",
+    "destination": "プティ・メルヴィーユ 函館駅前店 函館市若松町12-8，HAKOVIVA內",
+    "kind": "query"
+  },
+  "food-angelique": {
+    "label": "Angelique Voyage｜函館本店",
+    "destination": "アンジェリック ヴォヤージュ 函館市彌生町3-11",
+    "kind": "query"
   }
 };
   const aliases = {
@@ -1012,7 +1033,12 @@
   "望羊蹄｜Boyotei": "food-boyotei",
   "レストラン望羊蹄": "food-boyotei",
   "かに食べ放題 蟹座 札幌": "food-06",
-  "めぐりや": "food-17"
+  "めぐりや": "food-17",
+  "惠比壽食堂｜朝市丼飯橫丁": "food-20",
+  "拉麵專科 笑天": "food-shoten",
+  "大黑屋｜函館五稜郭店": "food-daikoku-hakodate",
+  "Petite Merveille｜函館站前店": "food-petite-ekimae",
+  "Angelique Voyage｜函館本店": "food-angelique"
 };
   const events = {
   "5": {
@@ -1119,11 +1145,18 @@
     ],
     "7": [
       "hakodate"
+    ],
+    "8": [
+      "lagent"
+    ],
+    "9": [
+      "food-14"
     ]
   },
   "9": {
     "0": [
-      "market"
+      "market",
+      "food-20"
     ],
     "1": [
       "goryo"
